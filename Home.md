@@ -7,8 +7,8 @@ Sample text.
 Sample text.
 
 1. Step one
+     Indented paragraph.
 1. Step two
-     Indented para
 1. Step three
 
 Bulleted list:
